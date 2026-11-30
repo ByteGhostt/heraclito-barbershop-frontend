@@ -1,0 +1,11 @@
+REPOSITORIO DEL FRONT-END (React JS) - esta evidencia:
+https://github.com/ByteGhostt/heraclito-barbershop-frontend
+
+REPOSITORIO DEL BACKEND (API en Node.js + Express + MySQL), al que se conecta el front-end:
+https://github.com/Cevillalba/heraclito-barbershop-api
+
+GAES Code Hunters · SENA ADSO · Ficha 3336171
+Integrantes: Kevin Steven Perdomo, César Enrique Villalba Sánchez, Harry Joel García, Maryuri Andrea Guapacha, Daniela Katerine Amaya
+Instructor: Jorge Portella
+
+Para ejecutar el front-end: ver frontend-heraclito/README.md (npm install y npm run dev).
