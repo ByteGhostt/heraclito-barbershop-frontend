@@ -64,3 +64,10 @@ input:focus, select:focus { outline: 1px solid var(--dorado); }
 .estado.CANCELADA { color: var(--error); border-color: var(--error); }
 
 .pie { text-align: center; color: var(--suave); font-size: 0.78rem; padding: 24px; border-top: 1px solid var(--borde); }
+
+/* Botones pequeños de la columna Acciones */
+.acciones-celda { white-space: nowrap; }
+.mini { background: none; border: 1px solid var(--suave); color: var(--texto); font: inherit; font-size: 0.75rem; padding: 4px 10px; margin-right: 6px; cursor: pointer; }
+.mini:hover { border-color: var(--dorado); color: var(--dorado); }
+.mini.peligro { border-color: var(--error); color: var(--error); }
+.tabla td:nth-child(6) { white-space: nowrap; } /* el precio no se parte en dos líneas */

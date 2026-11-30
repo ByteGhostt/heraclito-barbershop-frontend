@@ -47,3 +47,10 @@ export const agendarCita = (cita, token) => peticion('/citas/agendar', 'POST', c
 
 // Servicio para listar las citas: GET /citas (requiere token)
 export const listarCitas = (token) => peticion('/citas', 'GET', null, token);
+
+// Servicio para actualizar una cita: PUT /citas/:id (requiere token)
+// "cambios" puede traer: estado, fecha_hora, barbero_id o servicio_id.
+export const actualizarCita = (id, cambios, token) => peticion(`/citas/${id}`, 'PUT', cambios, token);
+
+// Servicio para eliminar una cita: DELETE /citas/:id (requiere token)
+export const eliminarCita = (id, token) => peticion(`/citas/${id}`, 'DELETE', null, token);
